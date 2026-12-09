@@ -67,6 +67,7 @@
 ### Side Projects
 | Project | Description | Tech Stack |
 |---|---|---|
+| [**Project 9+1**](https://github.com/dlswo0120/project-9-1) | 달에서 우주 쓰레기를 주워 팔고, 망원경을 키워 실제 시간에 맞춘 행성을 관측하는 실시간 3D 멀티플레이 웹 게임 · [플레이하기](https://project-9-1.playmoon.workers.dev) (2026.11 ~, 개인) | JavaScript, three.js, Supabase |
 | [**한강 돗자리**](https://github.com/dlswo0120/hangang-dotjari) | 로그인 없이 접속해 캐릭터로 한강 돗자리에 앉아 쉬는 실시간 3D 힐링 웹 공간 (2026.10, 개인) | JavaScript, Supabase |
 | [**팀구**](https://github.com/TeamGuu/TeamGuu-frontend) | 아마추어 축구 팀 매칭 플랫폼. 프론트엔드 담당 — 로그인·회원가입, 팀·매칭·경기장 화면과 REST API 연동, 페이지네이션, 지역·날짜 검색, 1:1 채팅 (2023, 캡스톤) | React, Axios |
 | **MyFoodieDay** | 카카오맵 API 기반 맛집 추천 앱 (인터넷프로그래밍 수업) | JavaScript, Kakao Map API |
