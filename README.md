@@ -68,6 +68,7 @@
 ### Side Projects
 | Project | Description | Tech Stack |
 |---|---|---|
+| [**BLUEDA**](https://github.com/dlswo0120/blueda) | 데이터를 외부로 보내지 않고 PC 안에서만 분석하는 윈도우용 EDA 도구. 파일을 끌어다 놓으면 결측·중복·이상치 같은 전처리 이슈를 먼저 점검하고, 기술통계·t검정·분산분석·카이제곱·회귀를 가설·p값 해석·효과 크기와 함께 보여 줌. 실행한 분석은 목적 → 코드 → 결과 → 해석 순서로 기록 · [내려받기](https://github.com/dlswo0120/blueda/releases/latest) (2026.11 ~ 2026.12, 개인) | Python, pandas, SciPy, statsmodels, PySide6 |
 | [**Project 9+1**](https://github.com/dlswo0120/project-9-1) | 달에서 우주 쓰레기를 주워 팔고, 망원경을 키워 실제 시간에 맞춘 행성을 관측하는 실시간 3D 멀티플레이 웹 게임 · [플레이하기](https://project-9-1.playmoon.workers.dev) (2026.11 ~, 개인) | JavaScript, three.js, Supabase |
 | [**한강 돗자리**](https://github.com/dlswo0120/hangang-dotjari) | 로그인 없이 접속해 캐릭터로 한강 돗자리에 앉아 쉬는 실시간 3D 힐링 웹 공간 (2026.10, 개인) | JavaScript, Supabase |
 | [**팀구**](https://github.com/TeamGuu/TeamGuu-frontend) | 아마추어 축구 팀 매칭 플랫폼. 프론트엔드 담당 — 로그인·회원가입, 팀·매칭·경기장 화면과 REST API 연동, 페이지네이션, 지역·날짜 검색, 1:1 채팅 (2023, 캡스톤) | React, Axios |
