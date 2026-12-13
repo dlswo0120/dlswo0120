@@ -13,7 +13,7 @@
 
 ## 🙋 Profile
 
-- 현대 AI Insight Campus AI 데이터 분석 트랙 1기 (2026.10 ~)
+- 현대 AI Insight Campus AI 데이터 분석 트랙 1기 (2026.10 \~)
 - 前 모바일·임베디드 기기 QA 엔지니어 (성능·전력 테스트, 호환성 검증, 기능 QA)
 - 명지대학교 컴퓨터공학과 졸업
 
@@ -70,9 +70,9 @@
 ### Side Projects
 | Project | Description | Tech Stack |
 |---|---|---|
-| **스터디 바벨탑** | 스터디를 하며 공부와 협업을 기록하는 포트폴리오용 사이트. 기록이 블록으로 쌓여 바벨탑이 되고, 내 활동 기록을 PDF로 내보낼 수 있음. 2~8인 스터디, 2~4인 파티(초대·알림·전원 확인 후 공동 블록), 스터디장 관리(내보내기·초대 코드 교체·삭제), Firestore 보안 규칙 테스트 66개. Google AI Studio(Gemini) 초안을 받아 Claude와 함께 실제 서비스로 다듬음 · [사이트](https://study-babel-tower.web.app) (2026.12 ~, 스터디 팀장) | React, TypeScript, Firebase, Vitest |
-| [**BLUEDA**](https://github.com/dlswo0120/blueda) | 데이터를 외부로 보내지 않고 PC 안에서만 분석하는 윈도우용 EDA 도구. 파일을 끌어다 놓으면 결측·중복·이상치 같은 전처리 이슈를 먼저 점검하고, 기술통계·t검정·분산분석·카이제곱·회귀를 가설·p값 해석·효과 크기와 함께 보여 줌. 실행한 분석은 목적 → 코드 → 결과 → 해석 순서로 기록 · [내려받기](https://github.com/dlswo0120/blueda/releases/latest) (2026.11 ~ 2026.12, 개인) | Python, pandas, SciPy, statsmodels, PySide6 |
-| [**Project 9+1**](https://github.com/dlswo0120/project-9-1) | 달에서 우주 쓰레기를 주워 팔고, 망원경을 키워 실제 시간에 맞춘 행성을 관측하는 실시간 3D 멀티플레이 웹 게임 · [플레이하기](https://project-9-1.playmoon.workers.dev) (2026.11 ~, 개인) | JavaScript, three.js, Supabase |
+| **스터디 바벨탑** | 스터디를 하며 공부와 협업을 기록하는 포트폴리오용 사이트. 기록이 블록으로 쌓여 바벨탑이 되고, 내 활동 기록을 PDF로 내보낼 수 있음. 2\~8인 스터디, 2\~4인 파티(초대·알림·전원 확인 후 공동 블록), 스터디장 관리(내보내기·초대 코드 교체·삭제), Firestore 보안 규칙 테스트 66개. Google AI Studio(Gemini) 초안을 받아 Claude와 함께 실제 서비스로 다듬음 · [사이트](https://study-babel-tower.web.app) (2026.12 \~, 스터디 팀장) | React, TypeScript, Firebase, Vitest |
+| [**BLUEDA**](https://github.com/dlswo0120/blueda) | 데이터를 외부로 보내지 않고 PC 안에서만 분석하는 윈도우용 EDA 도구. 파일을 끌어다 놓으면 결측·중복·이상치 같은 전처리 이슈를 먼저 점검하고, 기술통계·t검정·분산분석·카이제곱·회귀를 가설·p값 해석·효과 크기와 함께 보여 줌. 실행한 분석은 목적 → 코드 → 결과 → 해석 순서로 기록 · [내려받기](https://github.com/dlswo0120/blueda/releases/latest) (2026.11 \~ 2026.12, 개인) | Python, pandas, SciPy, statsmodels, PySide6 |
+| [**Project 9+1**](https://github.com/dlswo0120/project-9-1) | 달에서 우주 쓰레기를 주워 팔고, 망원경을 키워 실제 시간에 맞춘 행성을 관측하는 실시간 3D 멀티플레이 웹 게임 · [플레이하기](https://project-9-1.playmoon.workers.dev) (2026.11 \~, 개인) | JavaScript, three.js, Supabase |
 | [**한강 돗자리**](https://github.com/dlswo0120/hangang-dotjari) | 로그인 없이 접속해 캐릭터로 한강 돗자리에 앉아 쉬는 실시간 3D 힐링 웹 공간 (2026.10, 개인) | JavaScript, Supabase |
 | [**팀구**](https://github.com/TeamGuu/TeamGuu-frontend) | 아마추어 축구 팀 매칭 플랫폼. 프론트엔드 담당 — 로그인·회원가입, 팀·매칭·경기장 화면과 REST API 연동, 페이지네이션, 지역·날짜 검색, 1:1 채팅 (2023, 캡스톤) | React, Axios |
 | **MyFoodieDay** | 카카오맵 API 기반 맛집 추천 앱 (인터넷프로그래밍 수업) | JavaScript, Kakao Map API |
